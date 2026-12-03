@@ -1,12 +1,16 @@
-# test_spark.py
+import yfinance as yf
+from datetime import datetime, timedelta
 
-from pyspark.sql import SparkSession
+ticker = "ANT"  # Change to your desired ticker
 
-spark = SparkSession.builder \
-    .master("local[*]") \
-    .appName("test") \
-    .getOrCreate()
+end_date = datetime.today()
+start_date = end_date - timedelta(days=7)
 
-print("Spark Version:", spark.version)
+df = yf.download(
+    ticker,
+    start=start_date.strftime("%Y-%m-%d"),
+    end=end_date.strftime("%Y-%m-%d"),
+    progress=False
+)
 
-spark.stop()
+print(df[["Close"]])
