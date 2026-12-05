@@ -64,6 +64,7 @@ Power BI Desktop (live connection)
 Power BI Service
 
 ```
+<img width="3300" height="1372" alt="image" src="https://github.com/user-attachments/assets/45608c97-e1b8-4470-ae3c-edf2ab66620c" />
 
 
 ---
