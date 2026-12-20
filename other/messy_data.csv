@@ -1,0 +1,186 @@
+order_id,order_date,customer_id,customer_name,category,product,quantity,unit_price,status,city
+2001,11/15/2026,, ALICE ,electronics,Keyboard,0,9999.99,Returned,
+2002,2026-11-02,C002,Bob,Office,Notebook,5,6.5,Completed,Hartford
+2003,2026-11-03,C003,Carla,Electronics,Mouse,1,28.0,Pending,Manchester
+2004,2026-11-04,C001,Alice,Office,Desk Lamp,1,35.0,Completed,East Windsor
+2005,2026-11-04,C004,David,Home,Coffee Mug,4,12.0,Completed,Enfield
+2006,2026-11-05,C005,Elena,Electronics,Monitor,1,210.0,Cancelled,Hartford
+2007,2026-11-06,C002,Bob,Electronics,Headphones,2,60.0,Completed,Hartford
+2008,2026-11-06,C006,Fatima,Office,Pen Set,3,9.0,Completed,Windsor
+2009,2026-11-07,C003,Carla,Home,Throw Blanket,2,24.0,Completed,Manchester
+2010,2026-11-07,C007,George,Office,Notebook,1,6.5,Pending,Enfield
+2011,2026-11-08,C001,Alice,Electronics,Mouse,3,28.0,Completed,East Windsor
+2012,2026-11-09,C008,Hannah,Home,Coffee Mug,2,,Completed,Windsor
+2013,2026-11-10,C004,David,Electronics,Keyboard,1,45.0,Completed,Enfield
+2014,2026-11-10,C005, ELENA ,Office,Desk Lamp,2,35.0,Pending,Hartford
+2015,2026-11-11,C006,Fatima,Electronics,Monitor,1,210.0,Completed,Windsor
+2016,2026-11-12,C002,Bob,Home,Throw Blanket,1,24.0,Completed,Hartford
+2017,2026-11-13,C009,Ivan,Electronics,Headphones,1,60.0,Cancelled,Manchester
+2018,2026-11-14,C003,Carla,Office,Pen Set,4,9.0,Completed,manchester 
+2019,2026-11-15,C007,George,Home,Coffee Mug,3,12.0,Completed,Enfield
+2020,2026-11-15,C008,Hannah,electronics,Keyboard,2,45.0,Completed,Windsor
+2021,2026-11-16,C010,Julia,Office,Notebook,2,6.5,Completed,Hartford
+2022,2026-11-17,C009,Ivan,Home,Throw Blanket,2,24.0,Pending,Manchester
+2023,2026-11-18,C010,Julia,Electronics,Mouse,1,,Completed,Hartford
+2024,2026-11-19,C004,David,Office,Pen Set,2,9.0,completed ,Enfield
+2025,2026-11-19,C004,David,Office,Pen Set,2,9.0,Completed,Enfield
+2026,2026-11-20,C005,Elena,Home,Coffee Mug,2,12.0,Completed,Hartford
+2027,2026-11-21,C006, FATIMA ,Office,Notebook,3,6.5,Completed,Windsor
+2028,2026-11-22,C007,George,Electronics,Headphones,1,60.0,Completed,Enfield
+2029,2026-11-23,C008,Hannah,Office,Pen Set,5,9.0,Completed,Windsor
+2030,2026-11-24,C009,Ivan,Home,Coffee Mug,,12.0,Completed,Manchester
+2031,2026-11-25,C010,Julia,Electronics,Monitor,1,210.0,Completed,Hartford
+2032,,C001,Alice,Office,Notebook,2,6.5,Completed,East Windsor
+2033,2026-11-27,C003,Carla,Home,Throw Blanket,1,24.0,Completed,Manchester
+2034,2026-11-28,C002,Bob,Electronics,Mouse,2,,Completed,Hartford
+2035,2026-11-29,C005,Elena,Electronics,Keyboard,1,45.0,Completed,hartford 
+2036,2026-11-30,C006,Fatima,Home,Coffee Mug,3,12.0,Completed,Windsor
+2037,2026-11-21,C001,Alice,Electronics,Keyboard,2,45.0,Completed,East Windsor
+2038,11/15/2026,C002,Bob,Office,Notebook,5,6.5,Completed,Hartford
+2039,2026-11-01,C003,Carla,electronics,Mouse,1,28.0,Pending,Manchester
+2040,2026-11-24,C001, ALICE ,Office,Desk Lamp,1,35.0,Completed,East Windsor
+2041,2026-11-09,C004,David,Home,Coffee Mug,4,12.0,Completed,Enfield
+2042,2026-11-08,C005,Elena,Electronics,Monitor,1,$210.0,Cancelled,Hartford
+2043,2026-11-08,C002,Bob,Electronics,Headphones,2,60.0,Completed,Hartford
+2044,2026-11-05,C006,Fatima,Office,Pen Set,-1,9.0,Completed,Windsor
+2045,2026-11-24,C003,Carla,Home,Throw Blanket,2,,Completed,Manchester
+2046,2026-11-04,C007,George,Office,Notebook,1,6.5,Pending,Enfield
+2047,2026-11-22,C001,Alice,Electronics,Mouse,3,28.0,completed ,East Windsor
+2048,2026-11-24,,Hannah,Home,Coffee Mug,2,12.0,Completed,Windsor
+2049,2026-11-29,C004,David,Electronics,Keyboard,1,45.0,Completed,Enfield
+2050,2026-11-18,C005,Elena,Office,Desk Lamp,2,35.0,Pending,Hartford
+2051,2026-11-03,C006,Fatima,Electronics,Monitor,1,210.0,Completed,Windsor
+2052,2026-11-19,C002,Bob,Home,Throw Blanket,1,24.0,Completed,hartford 
+2053,2026-11-14,C009, IVAN ,Electronics,Headphones,1,60.0,Cancelled,Manchester
+2054,2026-11-02,C003,Carla,Office,Pen Set,4,9.0,Returned,Manchester
+2055,2026-11-01,C007,George,Home,Coffee Mug,3,12.0,Completed,Enfield
+2056,2026-11-03,C008,Hannah,Electronics,Keyboard,2,,Completed,Windsor
+2057,2026-11-07,C010,Julia,Office,Notebook,2,6.5,Completed,Hartford
+2058,2026-11-08,C009,Ivan,home,Throw Blanket,2,24.0,Pending,Manchester
+2059,2026-11-17,C010,Julia,Electronics,Mouse,,28.0,Completed,Hartford
+2060,2026-11-20,C004,David,Office,Pen Set,2,9.0,Completed,
+2061,2026-11-01,C004,David,Office,Pen Set,2,9.0,Completed,Enfield
+2062,2026-11-18,C005,Elena,Home,Coffee Mug,0,12.0,Completed,Hartford
+2063,,C006,Fatima,Office,Notebook,3,6.5,Completed,Windsor
+2064,2026-11-23,C007,George,Electronics,Headphones,1,60.0,Completed,Enfield
+2065,2026-11-21,C008,Hannah,Office,Pen Set,5,9.0,Completed,Windsor
+2066,2026-11-23,C009, IVAN ,Home,Coffee Mug,1,12.0,Completed,Manchester
+2067,2026-11-18,C010,Julia,Electronics,Monitor,1,,Completed,Hartford
+2068,2026-11-14,C001,Alice,Office,Notebook,2,9999.99,Completed,East Windsor
+2069,2026-11-08,C003,Carla,Home,Throw Blanket,1,24.0,Completed,manchester 
+2070,2026-11-15,C002,Bob,Electronics,Mouse,2,28.0,completed ,Hartford
+2071,2026-11-19,C005,Elena,Electronics,Keyboard,1,45.0,Completed,Hartford
+2072,2026-11-09,C006,Fatima,Home,Coffee Mug,3,12.0,Completed,Windsor
+2073,2026-11-26,C001,Alice,Electronics,Keyboard,2,45.0,Completed,East Windsor
+2074,2026-11-28,C002,Bob,Office,Notebook,5,6.5,Completed,Hartford
+2075,11/15/2026,C003,Carla,Electronics,Mouse,1,28.0,Pending,Manchester
+2076,2026-11-25,C001,Alice,Office,Desk Lamp,1,35.0,Completed,East Windsor
+2077,2026-11-26,C004,David,home,Coffee Mug,4,12.0,Completed,Enfield
+2078,2026-11-06,C005,Elena,Electronics,Monitor,1,,Cancelled,Hartford
+2079,2026-11-23,C002, BOB ,Electronics,Headphones,2,60.0,Completed,Hartford
+2080,2026-11-14,C006,Fatima,Office,Pen Set,3,9.0,Completed,Windsor
+2081,2026-11-11,C003,Carla,Home,Throw Blanket,2,24.0,Completed,Manchester
+2082,2026-11-09,C007,George,Office,Notebook,1,6.5,Pending,Enfield
+2083,2026-11-05,C001,Alice,Electronics,Mouse,3,$28.0,Completed,East Windsor
+2084,2026-11-07,C008,Hannah,Home,Coffee Mug,2,12.0,Completed,Windsor
+2085,2026-11-25,C004,David,Electronics,Keyboard,1,45.0,Completed,Enfield
+2086,2026-11-11,C005,Elena,Office,Desk Lamp,2,35.0,Pending,hartford 
+2087,2026-11-04,C006,Fatima,Electronics,Monitor,-1,210.0,Completed,Windsor
+2088,2026-11-03,C002,Bob,Home,Throw Blanket,,24.0,Completed,Hartford
+2089,2026-11-13,C009,Ivan,Electronics,Headphones,1,,Cancelled,Manchester
+2090,2026-11-04,C003,Carla,Office,Pen Set,4,9.0,Completed,Manchester
+2091,2026-11-12,C007,George,Home,Coffee Mug,3,12.0,Completed,Enfield
+2092,2026-11-28,C008, HANNAH ,Electronics,Keyboard,2,45.0,Completed,Windsor
+2093,2026-11-12,C010,Julia,Office,Notebook,2,6.5,completed ,Hartford
+2094,,C009,Ivan,Home,Throw Blanket,2,24.0,Pending,Manchester
+2095,2026-11-09,,Julia,Electronics,Mouse,1,28.0,Completed,Hartford
+2096,2026-11-26,C004,David,office,Pen Set,2,9.0,Completed,Enfield
+2097,2026-11-02,C004,David,Office,Pen Set,2,9.0,Completed,Enfield
+2098,2026-11-24,C005,Elena,Home,Coffee Mug,2,12.0,Completed,Hartford
+2099,2026-11-15,C006,Fatima,Office,Notebook,3,6.5,Completed,Windsor
+2100,2026-11-18,C007,George,Electronics,Headphones,1,,Completed,Enfield
+2101,2026-11-04,C008,Hannah,Office,Pen Set,5,9.0,Completed,Windsor
+2102,2026-11-30,C009,Ivan,Home,Coffee Mug,1,12.0,Completed,Manchester
+2103,2026-11-13,C010,Julia,Electronics,Monitor,1,210.0,Completed,hartford 
+2104,2026-11-03,C001,Alice,Office,Notebook,2,6.5,Completed,East Windsor
+2105,2026-11-18,C003, CARLA ,Home,Throw Blanket,1,24.0,Completed,Manchester
+2106,2026-11-10,C002,Bob,Electronics,Mouse,2,28.0,Completed,Hartford
+2107,2026-11-27,C005,Elena,Electronics,Keyboard,1,45.0,Returned,Hartford
+2108,2026-11-21,C006,Fatima,Home,Coffee Mug,3,12.0,Completed,Windsor
+2109,2026-11-20,C001,Alice,Electronics,Keyboard,2,45.0,Completed,East Windsor
+2110,2026-11-29,C002,Bob,Office,Notebook,5,6.5,Completed,Hartford
+2111,2026-11-28,C003,Carla,Electronics,Mouse,1,,Pending,Manchester
+2112,11/15/2026,C001,Alice,Office,Desk Lamp,1,35.0,Completed,East Windsor
+2113,2026-11-19,C004,David,Home,Coffee Mug,4,12.0,Completed,Enfield
+2114,2026-11-07,C005,Elena,Electronics,Monitor,1,210.0,Cancelled,Hartford
+2115,2026-11-23,C002,Bob,electronics,Headphones,2,60.0,Completed,Hartford
+2116,2026-11-03,C006,Fatima,Office,Pen Set,3,9.0,completed ,Windsor
+2117,2026-11-02,C003,Carla,Home,Throw Blanket,,24.0,Completed,Manchester
+2118,2026-11-22,C007, GEORGE ,Office,Notebook,1,6.5,Pending,Enfield
+2119,2026-11-08,C001,Alice,Electronics,Mouse,3,28.0,Completed,
+2120,2026-11-25,C008,Hannah,Home,Coffee Mug,2,12.0,Completed,windsor 
+2121,2026-11-10,C004,David,Electronics,Keyboard,1,45.0,Completed,Enfield
+2122,2026-11-03,C005,Elena,Office,Desk Lamp,2,,Pending,Hartford
+2123,2026-11-28,C006,Fatima,Electronics,Monitor,0,210.0,Completed,Windsor
+2124,2026-11-08,C002,Bob,Home,Throw Blanket,1,$24.0,Completed,Hartford
+2125,,C009,Ivan,Electronics,Headphones,1,60.0,Cancelled,Manchester
+2126,2026-11-04,C003,Carla,Office,Pen Set,4,9.0,Completed,Manchester
+2127,2026-11-13,C007,George,Home,Coffee Mug,3,12.0,Completed,Enfield
+2128,2026-11-09,C008,Hannah,Electronics,Keyboard,2,45.0,Completed,Windsor
+2129,2026-11-15,C010,Julia,Office,Notebook,2,6.5,Completed,Hartford
+2130,2026-11-21,C009,Ivan,Home,Throw Blanket,-1,24.0,Pending,Manchester
+2131,2026-11-27,C010, JULIA ,Electronics,Mouse,1,28.0,Completed,Hartford
+2132,2026-11-12,C004,David,Office,Pen Set,2,9.0,Completed,Enfield
+2133,2026-11-06,C004,David,Office,Pen Set,2,,Completed,Enfield
+2134,2026-11-12,C005,Elena,home,Coffee Mug,2,12.0,Completed,Hartford
+2135,2026-11-12,C006,Fatima,Office,Notebook,3,9999.99,Completed,Windsor
+2136,2026-11-07,C007,George,Electronics,Headphones,1,60.0,Completed,Enfield
+2137,2026-11-22,C008,Hannah,Office,Pen Set,5,9.0,Completed,windsor 
+2138,2026-11-09,C009,Ivan,Home,Coffee Mug,1,12.0,Completed,Manchester
+2139,2026-11-23,C010,Julia,Electronics,Monitor,1,210.0,completed ,Hartford
+2140,2026-11-30,C001,Alice,Office,Notebook,2,6.5,Completed,East Windsor
+2141,2026-11-22,C003,Carla,Home,Throw Blanket,1,24.0,Completed,Manchester
+2142,2026-11-21,,Bob,Electronics,Mouse,2,28.0,Completed,Hartford
+2143,2026-11-03,C005,Elena,Electronics,Keyboard,1,45.0,Completed,Hartford
+2144,2026-11-20,C006, FATIMA ,Home,Coffee Mug,3,,Completed,Windsor
+2145,2026-11-21,C001,Alice,Electronics,Keyboard,2,45.0,Completed,East Windsor
+2146,2026-11-06,C002,Bob,Office,Notebook,,6.5,Completed,Hartford
+2147,2026-11-18,C003,Carla,Electronics,Mouse,1,28.0,Pending,Manchester
+2148,2026-11-24,C001,Alice,Office,Desk Lamp,1,35.0,Completed,East Windsor
+2149,11/15/2026,C004,David,Home,Coffee Mug,4,12.0,Completed,Enfield
+2150,2026-11-06,C005,Elena,Electronics,Monitor,1,210.0,Cancelled,Hartford
+2151,2026-11-15,C002,Bob,Electronics,Headphones,2,60.0,Completed,Hartford
+2152,2026-11-13,C006,Fatima,Office,Pen Set,3,9.0,Completed,Windsor
+2153,2026-11-09,C003,Carla,home,Throw Blanket,2,24.0,Completed,Manchester
+2154,2026-11-30,C007,George,Office,Notebook,1,6.5,Pending,enfield 
+2155,2026-11-21,C001,Alice,Electronics,Mouse,3,,Completed,East Windsor
+2156,,C008,Hannah,Home,Coffee Mug,2,12.0,Completed,Windsor
+2157,2026-11-18,C004, DAVID ,Electronics,Keyboard,1,45.0,Completed,Enfield
+2158,2026-11-08,C005,Elena,Office,Desk Lamp,2,35.0,Pending,Hartford
+2159,2026-11-22,C006,Fatima,Electronics,Monitor,1,210.0,Completed,Windsor
+2160,2026-11-11,C002,Bob,Home,Throw Blanket,1,24.0,Returned,Hartford
+2161,2026-11-27,C009,Ivan,Electronics,Headphones,1,60.0,Cancelled,Manchester
+2162,2026-11-25,C003,Carla,Office,Pen Set,4,9.0,completed ,Manchester
+2163,2026-11-25,C007,George,Home,Coffee Mug,3,12.0,Completed,Enfield
+2164,2026-11-02,C008,Hannah,Electronics,Keyboard,2,45.0,Completed,Windsor
+2165,2026-11-08,C010,Julia,Office,Notebook,2,$6.5,Completed,Hartford
+2166,2026-11-27,C009,Ivan,Home,Throw Blanket,2,,Pending,Manchester
+2167,2026-11-02,C010,Julia,Electronics,Mouse,1,28.0,Completed,Hartford
+2168,2026-11-26,C004,David,Office,Pen Set,2,9.0,Completed,Enfield
+2169,2026-11-11,C004,David,Office,Pen Set,2,9.0,Completed,Enfield
+2170,2026-11-13,C005, ELENA ,Home,Coffee Mug,2,12.0,Completed,Hartford
+2171,2026-11-09,C006,Fatima,Office,Notebook,3,6.5,Completed,windsor 
+2172,2026-11-03,C007,George,electronics,Headphones,1,60.0,Completed,Enfield
+2173,2026-11-07,C008,Hannah,Office,Pen Set,-1,9.0,Completed,Windsor
+2174,2026-11-30,C009,Ivan,Home,Coffee Mug,1,12.0,Completed,Manchester
+2175,2026-11-19,C010,Julia,Electronics,Monitor,,210.0,Completed,Hartford
+2176,2026-11-29,C001,Alice,Office,Notebook,2,6.5,Completed,East Windsor
+2177,2026-11-23,C003,Carla,Home,Throw Blanket,1,,Completed,Manchester
+2178,2026-11-11,C002,Bob,Electronics,Mouse,2,28.0,Completed,
+2179,2026-11-07,C005,Elena,Electronics,Keyboard,1,45.0,Completed,Hartford
+2180,2026-11-21,C006,Fatima,Home,Coffee Mug,3,12.0,Completed,Windsor
+2016,2026-11-12,C002,Bob,Home,Throw Blanket,1,24.0,Completed,Hartford
+2049,2026-11-29,C004,David,Electronics,Keyboard,1,45.0,Completed,Enfield
+2102,2026-11-30,C009,Ivan,Home,Coffee Mug,1,12.0,Completed,Manchester
+2144,2026-11-20,C006, FATIMA ,Home,Coffee Mug,3,,Completed,Windsor
+2171,2026-11-09,C006,Fatima,Office,Notebook,3,6.5,Completed,windsor 
